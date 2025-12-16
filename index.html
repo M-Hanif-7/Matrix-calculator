@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>3x3 Matrix Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>3 × 3 Matrix Calculator</h1>
+
+    <div class="matrices">
+        <div class="matrix">
+            <h3>Matrix A</h3>
+            <input type="number" id="a1">
+            <input type="number" id="a2">
+            <input type="number" id="a3"><br>
+            <input type="number" id="a4">
+            <input type="number" id="a5">
+            <input type="number" id="a6"><br>
+            <input type="number" id="a7">
+            <input type="number" id="a8">
+            <input type="number" id="a9">
+        </div>
+
+        <div class="matrix">
+            <h3>Matrix B</h3>
+            <input type="number" id="b1">
+            <input type="number" id="b2">
+            <input type="number" id="b3"><br>
+            <input type="number" id="b4">
+            <input type="number" id="b5">
+            <input type="number" id="b6"><br>
+            <input type="number" id="b7">
+            <input type="number" id="b8">
+            <input type="number" id="b9">
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button onclick="add()">Add</button>
+        <button onclick="subtract()">Subtract</button>
+        <button onclick="multiply()">Multiply</button>
+
+    </div>
+
+    <div class="matrix result">
+        <h3>Result</h3>
+        <input id="r1" readonly>
+        <input id="r2" readonly>
+        <input id="r3" readonly><br>
+        <input id="r4" readonly>
+        <input id="r5" readonly>
+        <input id="r6" readonly><br>
+        <input id="r7" readonly>
+        <input id="r8" readonly>
+        <input id="r9" readonly>
+    </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
